@@ -11,6 +11,7 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 <h2>🌸 About Me</h2>
+
 - 🎓 Pursuing a BSc in Computing (Computer Science specialization) at the University of Technology, Jamaica.
 - 📊 Aspiring Data Analyst who enjoys working with information, solving problems, and exploring how technology can support better decisions.
 - 💻 Confident using Python, C, HTML, CSS, and Microsoft 365.
@@ -20,6 +21,10 @@
 - 🎬 Fun fact: I'm an award-winning video editor!
 
 <br>
+
+<h2>🧰 Tech Stack & Tools</h2>
+
+<div align="center">
   <h3>Programming & Web</h3>
   <img src="https://skillicons.dev/icons?i=python,c,html,css,java&theme=dark" alt="Python, C, HTML, CSS and Java icons" />
   <br/><br/>
