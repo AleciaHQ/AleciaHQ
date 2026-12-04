@@ -20,38 +20,23 @@
 - 🎬 Fun fact: I'm an award-winning video editor!
 🧰 Tech Stack & Tools
 <div align="center">
-  
-<h3>Programming & Web</h3>
-<p align="left">
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python"/>
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" width="48" height="48" alt="C"/>
-  <img src="https://cdn.simpleicons.org/html5/E34F26" width="48" height="48" alt="HTML5"/>
-  <img src="https://cdn.simpleicons.org/css3/1572B6" width="48" height="48" alt="CSS3"/>
-  <img src="https://cdn.simpleicons.org/java/007396" width="48" height="48" alt="Java"/>
-</p>
-
-<h3>Databases, Data & Platforms</h3>
-<p align="left">
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL"/>
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" height="48" alt="MongoDB"/>
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="48" height="48" alt="Microsoft SQL Server"/>
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI"/>
-  <img src="https://cdn.simpleicons.org/microsoft365/D83B01" width="48" height="48" alt="Microsoft 365"/>
-</p>
-
-<h3>Creative & Productivity Tools</h3>
-<p align="left">
-  <img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" width="48" height="48" alt="Adobe Premiere Pro"/>
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="48" height="48" alt="Canva"/>
-  <img src="https://cdn.simpleicons.org/bitwarden/175DDC" width="48" height="48" alt="Bitwarden"/>
-</p>
-
-<h3>Currently Learning</h3>
-<p align="left">
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" height="48" alt="JavaScript"/>
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="48" height="48" alt="C++"/>
-</p>
-
+  <h3>Programming & Web</h3>
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,java&theme=dark" alt="Python, C, HTML, CSS and Java icons" />
+  <br/><br/>
+  <h3>Databases, Data & Platforms</h3>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL and MongoDB icons" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft 365" />
+  <br/><br/>
+  <h3>Creative & Productivity Tools</h3>
+  <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white" alt="Bitwarden" />
+  <br/><br/>
+  <h3>Currently Learning</h3>
+  <img src="https://skillicons.dev/icons?i=javascript,cpp&theme=dark" alt="JavaScript and C++ icons" />
 </div>📊 GitHub Dashboard
 These cards are generated and stored in this profile repository by GitHub Actions. The dashboard refreshes automatically each day.
 
