@@ -12,13 +12,13 @@
   </a>
 <h2>🌸 About Me</h2>
 
-- 🎓 Pursuing a BSc in Computing (Computer Science specialization) at the University of Technology, Jamaica.
-- 📊 Aspiring Data Analyst who enjoys working with information, solving problems, and exploring how technology can support better decisions.
-- 💻 Confident using Python, C, HTML, CSS, and Microsoft 365.
-- 🗃️ Familiar with SQL and database concepts.
-- 🌱 Currently learning JavaScript and C++.
-- 🤝 Open to collaborations, meaningful projects, and opportunities to learn with others.
-- 🎬 Fun fact: I'm an award-winning video editor!
+🎓 Pursuing a BSc in Computing (Computer Science specialization) at the University of Technology, Jamaica.
+📊 Aspiring Data Analyst who enjoys working with information, solving problems, and exploring how technology can support better decisions.
+💻 Confident using Python, C, HTML, CSS, and Microsoft 365.
+🗃️ Familiar with SQL and database concepts.
+🌱 Currently developing my Excel skills for data analysis.
+🤝 Open to collaborations, meaningful projects, and opportunities to learn with others.
+🎬 Fun fact: I'm an award-winning video editor!
 
 <br>
 
@@ -41,7 +41,7 @@
   <img src="https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white" alt="Bitwarden" />
   <br/><br/>
   <h3>Currently Learning</h3>
-  <img src="https://skillicons.dev/icons?i=javascript,cpp&theme=dark" alt="JavaScript and C++ icons" />
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Microsoft Excel"/>
 </div>📊 GitHub Dashboard
 These cards are generated and stored in this profile repository by GitHub Actions. The dashboard refreshes automatically each day.
 
