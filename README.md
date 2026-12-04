@@ -19,7 +19,7 @@
 - 🌱 Currently learning JavaScript and C++.
 - 🤝 Open to collaborations, meaningful projects, and opportunities to learn with others.
 - 🎬 Fun fact: I'm an award-winning video editor!
-
+<div align="left">
 <br>
   <h3>Programming & Web</h3>
   <img src="https://skillicons.dev/icons?i=python,c,html,css,java&theme=dark" alt="Python, C, HTML, CSS and Java icons" />
