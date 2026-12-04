@@ -41,7 +41,8 @@
   <img src="https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white" alt="Bitwarden" />
   <br/><br/>
   <h3>Currently Learning</h3>
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel" />
+
 </div>📊 GitHub Dashboard
 These cards are generated and stored in this profile repository by GitHub Actions. The dashboard refreshes automatically each day.
 
